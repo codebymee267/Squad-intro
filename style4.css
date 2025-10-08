@@ -1,0 +1,40 @@
+header {
+    background-color: rgb(114, 68, 68);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+body {
+    color: rgb(209, 204, 204);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(167, 117, 117);
+}
+h3 {
+    color: rgb(114, 68, 68);
+    font-size: x-large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.emaillink {
+    color: red;
+}
+footer {
+    background-color: rgb(114, 68, 68);
+    color: white;
+    text-align: center;
+}
+p , label , dl , dd , dt {
+    color: rgb(114, 68, 68);
+}
+.box {
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0,1);
+    margin-left: 50px;
+    margin-right: 50px;
+}

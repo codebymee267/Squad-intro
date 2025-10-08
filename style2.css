@@ -1,0 +1,50 @@
+header {
+    background-color: rgb(8, 61, 82);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+body {
+    background-color: skyblue;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h3 {
+    color: #102247;
+    font-size: x-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.emaillink {
+    color: red;
+}
+footer {
+    background-color: rgb(8, 61, 82);
+    color: skyblue;
+    text-align: center;
+}
+table, th, td {
+    border: 2px solid black;
+    text-align: center;
+    margin: 10px;
+    border-collapse: collapse;
+}
+.box {
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0,1);
+    margin-left: 50px;
+    margin-right: 50px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+}
